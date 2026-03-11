@@ -1,0 +1,56 @@
+.appContainer {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 24px 16px;
+}
+
+.logo {
+  position: fixed;
+  top: 24px;
+  left: 24px;
+}
+
+.content {
+  max-width: 1120px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 32px;
+}
+
+.slogan {
+  text-transform: uppercase;
+  color: #1ed760;
+  font-size: 64px;
+  font-weight: bold;
+  text-align: center;
+}
+
+.signIn {
+  font-size: 32px;
+  font-weight: bold;
+  color: #1ed760;
+  text-align: center;
+}
+
+@media (max-width: 1060px) {
+  .slogan {
+    font-size: 40px;
+  }
+  .signIn {
+    font-size: 24px;
+  }
+}
+
+@media (max-width: 768px) {
+  .slogan {
+    font-size: 24px;
+  }
+  .signIn {
+    font-size: 20px;
+  }
+}
